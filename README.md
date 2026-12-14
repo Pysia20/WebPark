@@ -48,7 +48,7 @@ $\color{gray} \text{now mostly without pico park sprites! revolutionary stuff}$
 
 The game is being developed by 2 people
 
-- Pysia20 : all Frontend / client side stuff, so rendering, sending inputs, animations, menus, CSS etc. and in the future art
+- Pysia20 : all Frontend / client side stuff, so rendering, sending inputs, animations, menus, CSS etc. and art
 - LLoydowski: all Backend / server side stuff, so physics, networking, server set up, entities/objects etc.
 
 We are designing the game together
